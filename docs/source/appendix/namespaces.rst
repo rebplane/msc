@@ -521,10 +521,10 @@ Utility functions.
      - Return Type
      - Description
    * - ``executeAndQueryResult(String cmd)``
-     - Boolean
+     - Int
      - Run an ``/execute`` command as the console and return its result value.
    * - ``executeAndQuerySuccess(String cmd)``
-     - Int
+     - Boolean
      - Run an ``/execute`` command as the console and return whether or not it succeeded.
    * - ``randomUUID()``
      - String
